@@ -1,0 +1,13 @@
+{
+  "name": "mcp2cli",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-19",
+  "compatibility_flags": ["nodejs_compat"],
+  "kv_namespaces": [
+    {
+      "binding": "MCP2CLI",
+      "id": "local-dev",
+      "preview_id": "local-dev"
+    }
+  ]
+}

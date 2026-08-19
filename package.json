@@ -1,0 +1,23 @@
+{
+  "name": "mcp2cli",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Turn any MCP into a short skill, CLI, curl, and slash commands",
+  "license": "MIT",
+  "author": "Renan Simoes",
+  "workspaces": [
+    "packages/core",
+    "packages/gen",
+    "packages/cli",
+    "packages/worker"
+  ],
+  "scripts": {
+    "build": "npm run build -w @mcp2cli/core && npm run build -w @mcp2cli/gen && npm run build -w @mcp2cli/cli",
+    "test": "npm run test -w @mcp2cli/core && npm run test -w @mcp2cli/gen && npm run test -w @mcp2cli/cli && npm run test -w @mcp2cli/worker",
+    "dev:worker": "npm run build -w @mcp2cli/core && npm run build -w @mcp2cli/gen && npm run dev -w @mcp2cli/worker",
+    "mcp2cli": "node packages/cli/dist/bin.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
